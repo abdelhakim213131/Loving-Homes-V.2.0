@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <title>الحزم</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container nav-inner">
+            <div class="text-logo">
+                <span>فندق للكلاب</span>
+                <img src="images/icon_dog.png" alt="Dog Icon" class="dog-icon">
+                <button class="icon-btn darkmode-btn" id="toggleDarkBtn" title="تبديل الوضع الليلي" onclick="toggleDarkMode()" style="margin-left:12px;order:0;">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <div class="nav-font-tools">
+                <span>تغيير أو تصغير الخط</span>
+                <button class="icon-btn" type="button" onclick="increaseFont()" title="تكبير الخط">
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                <button class="icon-btn" type="button" onclick="decreaseFont()" title="تصغير الخط">
+                        <i class="fa-solid fa-minus"></i>
+                    </button>
+            </div>
+            <div class="nav-cart">
+                <a href="cart.html">
+                    <i class="fa-solid fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+            <nav class="hamburger" onclick="toggleMenu()" title="القائمة">☰</nav>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="store.html">المتجر</a>
+                <a href="packages.html" class="active">الحزم</a>
+                <a href="contact.html">تواصل</a>
+            </nav>
+            <div class="nav-reader">
+                <span>تشغيل القارئ</span>
+                <button class="icon-btn" type="button" onclick="toggleReader()" title="تشغيل القارئ">
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+            </div>
+            <div class="brand-logo">
+                <img src="images/logo.png" alt="LOVING HOMES">
+            </div>
+        </div>
+    </header>
+    <main class="container">
+
+        <section class="section package-cards-section">
+            <h1 class="section-title animate-on-scroll">الحزم</h1>
+            <div class="packages-flex">
+                <div class="package-card-custom animate-on-scroll ">
+                    <h2 class="package-title ">الحزمة الكلاسيكية</h2>
+                    <div class="package-price ">80
+                        <span>$</span>
+                    </div>
+                    <ul class="package-features ">
+                        <li>
+                            <i class="fa-solid fa-dog "></i> 3 أنشطة\3 مرات المشي
+                        </li>
+                        <li>
+                            <i class=" fa-solid fa-house "></i> حظيرة لعب داخلية
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-scissors"></i><i class="fa-solid fa-bath"></i> جلسة حلاقة وتنضيف
+                        </li>
+
+                        <li>
+                            <img src="images/relax.png" alt="منطقة للاسترخاء" style="width:28px; height:28px; vertical-align:middle;"> منطقة للاسترخاء
+                        </li>
+
+                    </ul>
+                    <button class="package-btn " onclick="addToCart( 'الحزمة الكلاسيكية',80, 'package') ">اختر هذه الحزمة</button>
+                </div>
+                <!-- باقة وسط -->
+                <div class="package-card-custom featured animate-on-scroll ">
+                    <h2 class="package-title ">الحزمة المميزة</h2>
+                    <div class="package-price ">100
+                        <span>$</span>
+                    </div>
+                    <ul class="package-features ">
+                        <li>
+                            <i class="fa-solid fa-dog "></i> 4 أنشطة\4 مرات المشي
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-building-lock"></i> المساحة الخاصة
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-camera "></i> التحديثات اليومية/الصور
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-award"></i> مكافآت
+                        </li>
+
+                    </ul>
+                    <button class="package-btn featured-btn " onclick="addToCart( 'الحزمة المميزة',100, 'package') ">اختر هذه الحزمة</button>
+                </div>
+                <div class="package-card-custom animate-on-scroll ">
+                    <h2 class="package-title ">رحلة اليوم</h2>
+                    <div class="package-price ">50
+                        <span>$</span>
+                    </div>
+                    <ul class="package-features ">
+                        <li>
+                            <i class="fa-solid fa-bed "></i> 2 مرات المشي
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-bone "></i> وجة واحدة يومياً
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-dog "></i> جلسة لعب قصيرة
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-video "></i> مراقبة بالكاميرا
+                        </li>
+                    </ul>
+                    <button class="package-btn " onclick="addToCart( 'رحلة اليوم',50, 'package') ">اختر هذه الحزمة</button>
+                </div>
+            </div>
+            <!-- تذكير بخيارات التخصيص والاتصال يدعم المستخدم قبل إتمام الحجز. -->
+            <div class="package-bottom ">
+                <h3>حزم مخصصة</h3>
+                <p>يمكنك التواصل معنا إذا احتجت إلى حزمة تناسب مدة إقامة مختلفة أو خدمات إضافية.</p>
+                <a class="btn " href="contact.html ">تواصل لتخصيص حزمة</a>
+            </div>
+        </section>
+    </main>
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>
